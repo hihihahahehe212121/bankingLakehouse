@@ -22,3 +22,12 @@ class Config:
     ORACLE_USERNAME = "your_username"
     ORACLE_PASSWORD = "your_password"
     ORACLE_DRIVER = "oracle.jdbc.OracleDriver"
+
+    # LAKEHOUSE PATH
+    BRONZE_PATH = "/bronze/"
+    SILVER_PATH = "/silver/"
+    GOLD_PATH = "/gold/"
+
+    # METADATA
+    METADATA_TABLE = "ETL_METADATA"
+    ETL_LOG_TABLE = "ETL_EXECUTION_LOG"
