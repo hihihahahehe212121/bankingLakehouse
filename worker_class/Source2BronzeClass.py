@@ -7,7 +7,7 @@ from decimal import Decimal
 from Common_lib.oracle_connection import OracleConnection
 
 
-class Source2BronzeWorker:
+class Source2BronzeClass:
 
     def __init__(
         self,
