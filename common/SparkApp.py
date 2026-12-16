@@ -36,6 +36,31 @@ class SparkApp:
             .config("spark.cores.max", "1")
             .config("spark.executor.cores", "1")
             .config("spark.executor.memory", "512m")
+            # MinIO - S3A configuration
+            .config(
+                "spark.hadoop.fs.s3a.endpoint",
+                Config.MINIO_ENDPOINT
+            )
+            .config(
+                "spark.hadoop.fs.s3a.access.key",
+                Config.MINIO_ACCESS_KEY -- devops management
+            )
+            .config(
+                "spark.hadoop.fs.s3a.secret.key",
+                Config.MINIO_SECRET_KEY -- devops management
+            )
+            .config(
+                "spark.hadoop.fs.s3a.path.style.access",
+                "true"
+            )
+            .config(
+                "spark.hadoop.fs.s3a.connection.ssl.enabled",
+                "false"
+            )
+            .config(
+                "spark.hadoop.fs.s3a.impl",
+                "org.apache.hadoop.fs.s3a.S3AFileSystem"
+            )
             .getOrCreate()
         )
 
