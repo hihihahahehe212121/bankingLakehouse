@@ -1,4 +1,6 @@
 
+#Bronze (MinIO) -> ReadFlatFileClass -> Spark DataFrame -> Transform / Validate -> Silver (Iceberg)
+
 class ReadFlatFileClass:
 
     def __init__(
