@@ -106,3 +106,7 @@ with DAG(
     )
 
     wait_for_process_dt >> run_pipeline
+
+#SqlSensor: kiểm tra Oracle có PROCESS_DT mới chưa.
+#PythonOperator: gọi hàm load_table().
+#   - >>: quy định task nào chạy trước.
