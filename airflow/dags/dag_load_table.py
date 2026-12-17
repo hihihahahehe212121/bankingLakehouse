@@ -58,7 +58,7 @@ def load_table(**context):
     )
 
     pipeline = PipelineLoadTableToLakehouse(
-        source_table="YOUR_SCHEMA.YOUR_TABLE",
+        source_table="YOUR_SCHEMA.YOUR_TABLE", #thay bàng function
         process_dt=process_dt
     )
 
